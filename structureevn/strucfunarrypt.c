@@ -6,7 +6,7 @@ struct Data
     int size;
 };
 
-void show()
+void show(struct Data *p)
 {
     // this function will use for display array..
     // HINT: use for loop pass structure address from main use pointer
@@ -31,7 +31,7 @@ void main()
 {
 
         struct Data d={{1,2,3,4,5},5};
-        //show()
+        //show(&d)
         //sum();
         //doubleData()
         //show()
