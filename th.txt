@@ -1263,3 +1263,114 @@ main(){
 
 
 }
+
+2 type of of type casting:
+converting 1 value from 1 data type to another data
+
+int -> float
+float ->int
+int ->char
+cahr ->int
+
+auto/implicti type casting
+int x = 10.90;
+printf(x) --> 10
+
+
+int a = 10;
+float b;
+
+b = a;
+printf(a) / 10
+printf(b) // 10.0000-
+
+int a = 10;
+flaot b = 5.5;
+
+float result = a  + b;
+			= 10.00 + 5.5
+
+
+explicit type casting:
+
+(data_type) expression;
+(float)a;
+(int)b;
+(char)x;
+
+
+converting 1 value from 1 data type to another data:
+types of typecasting:
+
+implicit/auto type casting
+	compiler:
+
+
+
+int x = 100.90;
+print(x); 100
+
+float f = 90;
+print(f) // 90.000000
+
+
+explicit type casting:
+(int)expression
+
+(int)10.90;
+(int)a;
+(float)90;
+
+
+97-122
+a-b c d e f 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
