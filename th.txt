@@ -1327,6 +1327,22 @@ a-b c d e f
 
 
 
+[ground empty]
+1->st person --> 4 byte allocation done :22
+[[4]]
+2->nd person --> 4 byte allocation done :25
+reallocation
+[[4]+[4]]
+
+
+reallocation
+[[4]+[4]+[4]]
+
+
+
+
+
+
 
 
 
