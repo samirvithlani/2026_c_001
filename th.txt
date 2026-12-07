@@ -1339,54 +1339,19 @@ reallocation
 [[4]+[4]+[4]]
 
 
+//menu driven code:
+
+student detail application:
+sid,sname,pers
+
+2 student data:
 
 
+press 1 for scan data:
+press 2 for print data:
+press 3 for exit.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+structure:
+function:
+loop:
