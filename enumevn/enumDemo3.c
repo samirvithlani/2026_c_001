@@ -2,9 +2,9 @@
 
 enum Status
 {
-    PENDING,  // 0
-    APPROVED, // 1
-    REJECTED  // 2
+    PENDING=10,  // 0
+    APPROVED=20, // 1
+    REJECTED=25  // 2
 };
 
 void main()

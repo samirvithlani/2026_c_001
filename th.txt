@@ -1368,6 +1368,23 @@ while,do while
 functions,
 
 
+deliveryStatus enum
+{
+	deliverypending,
+	outfordelivery,
+	delivvered,
+	canceld
+}
+
+
+choice --> enter your choice ..
+press 1 for schedule  -->outfordelivery
+	press y for recived
+		status -->delivered
+	press n for not recived
+		press canceled
+press 2 for cancel  --->cacnel
+
 
 
 
