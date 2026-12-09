@@ -1355,3 +1355,23 @@ press 3 for exit.
 structure:
 function:
 loop:
+
+<---------------------------->
+for 2 employees
+EID,ENAME,SALRY --> structure
+
+press 1 for scan data
+press 2 for print data
+press 3 for exit
+
+while,do while
+functions,
+
+
+
+
+
+
+
+
+
