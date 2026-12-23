@@ -1501,5 +1501,40 @@ create 1 struct employee :
 get data from user scanf
 
 
+FILE HANDLING:
+
+to achive data persistancy we use file or database
+
+open
+read/write ++
+close
+
+file location
+path:
+
+realtive path: th.txt ,,loops\forLoop.c
+abs path: D:\royal\2026_c_001\th.txt
+
+
+A/B/C/D/demo.txt
+
+our current location is D folder
+
+demo.txt --> current dir   it will go to find D folder
+./demo.txt  -->current dir it will go to find D folder
+
+../demo.txt  -->parent dir" it will go to find C folder
+
+../../demo.txt -->parent to parent it will go find B folder
+../../../demo.txt
+
+
+
+
+
+
+
+
+
 
 
