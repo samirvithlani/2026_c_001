@@ -1385,9 +1385,120 @@ press 1 for schedule  -->outfordelivery
 		press canceled
 press 2 for cancel  --->cacnel
 
+## **2. Railway Collision Simulator**
+
+Two trains are travelling towards each other.
+
+- Train A starts at position 0 and moves 60 km/h.
+- Train B starts at position 300 km and moves 40 km/h.
+- Both move simultaneously.
+- Calculate their positions every minute.
+- Stop when they meet.
+- Display total time and meeting position.
 
 
 
+
+### **15. The Game of 21**
+
+Two players play a number game.
+
+- Start from 0.
+- Each player can add 1, 2 or 3.
+- The player who reaches exactly 21 wins.
+- Players take turns.
+
+
+### **2. Digital Number Display**
+
+A digital display has three positions.
+
+- Start with 000.
+- Increase the number by 1 every iteration.
+- When the last digit reaches 10, reset it and increase the middle digit.
+- When the middle digit reaches 10, reset it and increase the first digit.
+- Stop at 999.
+
+code
+
+001
+002
+003
+004
+005
+006
+007
+008
+009
+010
+011
+012
+013
+014
+015
+016
+017
+018
+019
+020
+021
+022..
+
+090
+190
+192
+
+999
+
+fd=0
+md=0
+ld=0
+print("%d%d%d",fd,md,ld)
+
+
+FILE HANDLING:
+
+we are not able store output permently
+
+data permently store: so we need data persistancy:
+
+to store data in form of file or database called data persistancy
+
+major we can do 3 operations over file:
+
+1)open 
+2)read/write
+3)close
+
+
+path:
+realtive path:udfmrng\basepowr.c
+absolute path:D:\royal\2026_c_001\udfmrng\basepowr.c
+
+
+D:\royal\2026_c_001\th.txt
+th.txt
+
+
+
+./th.txt  --> ./ current dir
+../th.txt ->parent dir
+../../th.txt --> parent to parent
+
+
+A/B/C/D/demo.txt
+
+./demo.txt : --> it will go to find file in D folder
+../demo.txt : -->it will go to find file in C folder
+../../demo.txt : ->it will go to find file in B folder
+../../../demo.txt:->it will go to find file in A folder
+
+
+./demo.txt and  demo.txt -->both are same
+
+create 1 struct employee :
+
+get data from user scanf
 
 
 
