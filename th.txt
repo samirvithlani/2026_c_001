@@ -1527,14 +1527,3 @@ demo.txt --> current dir   it will go to find D folder
 
 ../../demo.txt -->parent to parent it will go find B folder
 ../../../demo.txt
-
-
-
-
-
-
-
-
-
-
-
