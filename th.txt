@@ -1527,3 +1527,27 @@ demo.txt --> current dir   it will go to find D folder
 
 ../../demo.txt -->parent to parent it will go find B folder
 ../../../demo.txt
+
+------------------------------
+write a c programme:
+
+create user defiend copy function no return no argument:
+	take source file name from user using scanf
+		eg user has entered: demo1.txt
+	if file is present read all data from file using fgetc()
+	take destination file name from user using scanf:
+		demo1.txt :
+
+	if not display message file is not present:
+
+
+
+
+
+
+
+
+
+
+
+

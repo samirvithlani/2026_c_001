@@ -1,11 +1,12 @@
 #include<stdio.h>
+#include<string.h>
 
 void main(){
 
 
     FILE *fp;
-    int id;
-    char name[100];
+    int id,max=0;
+    char name[100],name2[100];
     float salary;
 
     fp = fopen("./employee.txt","r");
@@ -16,6 +17,11 @@ void main(){
     }
 
     while((fscanf(fp,"%d %s %f",&id,&name,&salary))==3){
+        if(salary>max){
+            max = salary;
+            strcpy(name2,name);
+        }
+        
         printf("Id = %d",id);
         printf("\tName = %s",name);
         printf("\tSalary = %.2f",salary);
@@ -23,6 +29,10 @@ void main(){
     }
     fclose(fp);
 
+    //printf("\n max salary = %d",max);
+    printf("\n max salary user = %s",name2);
+
+    
 
 
 }
