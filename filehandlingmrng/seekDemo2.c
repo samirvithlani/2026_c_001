@@ -16,6 +16,7 @@ void main(){
 
     for(i=1;i<=4;i++){
         fgets(name,sizeof(name),fp);
+        
     }
     position = ftell(fp);
     printf("\n poisiton = %ld",position);
